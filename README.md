@@ -38,6 +38,11 @@ Capture:
 Do not use mock screenshots as proof. Capture the running app on your own computer.
 
 ## Future improvements
+## Project Screenshots
+
+![SmartPlate Screenshot 1](Screenshot%202026-12-31%20121543.png)
+
+![SmartPlate Screenshot 2](Screenshot%202026-12-31%20121909.png)
 - Train and validate the model with real, consented canteen data.
 - Add daily demand history and seasonal factors.
 - Add a verified NGO/contact directory and donation scheduling.
